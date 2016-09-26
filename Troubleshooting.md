@@ -11,7 +11,7 @@ This problem is not caused by this extension but the extension makes it more vis
 I believe this applies to version 5.0.d
 
 ### Fix
-Fix is to add a tag to something in the site and then save the site details again.
+Fix is to add a tag, via edit properties, to something in the site and then save the site details again.
 
 ### Cause
 A tag has been deleted via the tag manager leaving the site with no tags and in an inconsistent state.
