@@ -33,3 +33,5 @@ If you look in the node browser you will see:
     cm:taggable           d:category  Collection
     cm:tagScopeCache      d:content   null
 
+
+See [https://issues.alfresco.com/jira/browse/ALF-21875](https://issues.alfresco.com/jira/browse/ALF-21875)
